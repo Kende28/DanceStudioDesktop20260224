@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DanceStudioDesktop", "DanceStudioDesktop\DanceStudioDesktop.csproj", "{3AD59D1A-D1E3-473C-BCA7-1043F32BDDC8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3AD59D1A-D1E3-473C-BCA7-1043F32BDDC8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AD59D1A-D1E3-473C-BCA7-1043F32BDDC8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AD59D1A-D1E3-473C-BCA7-1043F32BDDC8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AD59D1A-D1E3-473C-BCA7-1043F32BDDC8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DC9C2BE4-00EE-4193-BE94-C81F7D709444}
+	EndGlobalSection
+EndGlobal
